@@ -79,7 +79,7 @@ Pomieszczenie przekracza normę, gdy `heating / cube > norm` (ostra nierównoś�
 
 ## Diagram klas UML
 
-![Diagram klas UML](Diagram%20UML.png)
+<img width="1024" height="1100" alt="Diagram UML" src="https://github.com/user-attachments/assets/8a87db52-251b-4cb5-ae9c-9057b14c3de8" />
 
 ## Zespół projektowy
 
